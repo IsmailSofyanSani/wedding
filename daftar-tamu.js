@@ -99,6 +99,7 @@ const daftarTamu = [
     { nama: 'Ditha', kategori: 'Teman Mempelai Pria' },
     { nama: 'Farid', kategori: 'Teman Mempelai Pria' },
     { nama: 'Gede', kategori: 'Teman Mempelai Pria' },
+    { nama: 'AsbunGenk', kategori: 'Teman Mempelai Pria' },
     
     // ========== TAMBAHKAN TAMU ANDA DI BAWAH INI ==========
     // Format: { nama: 'Nama Lengkap', kategori: 'Keluarga/Teman Mempelai Wanita/Kerja/Teman Mempelai Pria' },
