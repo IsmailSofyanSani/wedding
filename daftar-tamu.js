@@ -65,7 +65,7 @@ const daftarTamu = [
     { nama: 'Faisholli Khoniansah', kategori: 'Teman Mempelai Wanita' },
     { nama: 'Ega Rizki Saputra', kategori: 'Teman Mempelai Wanita' },
     { nama: 'Diki Romadhoni', kategori: 'Teman Mempelai Wanita' },
-    { nama: '', kategori: 'Teman Mempelai Wanita' },
+    { nama: 'teman-teman MRK 2', kategori: 'Teman Mempelai Wanita' },
     
 
     // REKAN KERJA
