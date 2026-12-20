@@ -864,6 +864,7 @@
                                 <option value="Keluarga">Keluarga</option>
                                 <option value="Teman">Teman</option>
                                 <option value="Kerja">Kerja</option>
+                                <option value="Teman Mempelai Wanita">Teman Mempelai Wanita</option>
                                 <option value="Teman Mempelai Pria">Teman Mempelai Pria</option>
                             </select>
                         </div>
@@ -942,7 +943,11 @@ Hormat kami,
         function updateStats() {
             const total = daftarTamu.length;
             const family = daftarTamu.filter(t => t.kategori === 'Keluarga').length;
-            const friends = daftarTamu.filter(t => t.kategori === 'Teman' || t.kategori === 'Teman Mempelai Wanita').length;
+            const friends = daftarTamu.filter(t => 
+                t.kategori === 'Teman' || 
+                t.kategori === 'Teman Mempelai Wanita' || 
+                t.kategori === 'Teman Mempelai Pria'
+            ).length;
             const others = total - family - friends;
             
             document.getElementById('totalGuests').textContent = total;
