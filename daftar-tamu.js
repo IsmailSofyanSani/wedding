@@ -84,6 +84,7 @@ const daftarTamu = [
     { nama: 'Dedi', kategori: 'Teman Mempelai Pria' },
     { nama: 'Aida', kategori: 'Teman Mempelai Pria' },
     { nama: 'iik', kategori: 'Teman Mempelai Pria' },
+    { nama: 'Tadir', kategori: 'Teman Mempelai Pria' },
     { nama: 'Adil', kategori: 'Teman Mempelai Pria' },
     { nama: 'Humam', kategori: 'Teman Mempelai Pria' },
     { nama: 'Ricky', kategori: 'Teman Mempelai Pria' },
